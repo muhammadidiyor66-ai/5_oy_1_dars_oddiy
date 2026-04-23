@@ -1,0 +1,401 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+body {
+  background-color: #014e56;
+  color: #fff;
+  overflow-x: hidden;
+}
+.container {
+  max-width: 1110px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* HEADER */
+.hero-section {
+  min-height: 700px;
+  padding-top: 73px;
+  position: relative;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 120px;
+}
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 80px;
+}
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  margin-right: 40px;
+  font-weight: bold;
+  font-size: 18px;
+}
+.contact-btn {
+  padding: 12px 32px;
+  border: 2px solid #fff;
+  border-radius: 25px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.contact-btn:hover {
+  background: #fff;
+  color: #014e56;
+}
+
+.hero-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.hero-title {
+  font-size: clamp(40px, 8vw, 100px);
+  max-width: 635px;
+  line-height: 1;
+}
+.highlight {
+  color: #f67e7e;
+}
+.hero-description {
+  max-width: 445px;
+  margin-top: 20px;
+}
+.blue-line {
+  width: 50px;
+  height: 4px;
+  background: #79c8c7;
+  border: none;
+  margin-bottom: 79px;
+}
+.hero-description p {
+  font-size: 18px;
+  line-height: 28px;
+}
+
+/* FEATURES */
+.features-section {
+  background-color: #012d32;
+  padding: 140px 0;
+}
+.features-wrapper {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+}
+.features-title-side {
+  max-width: 445px;
+}
+.red-line {
+  width: 50px;
+  height: 4px;
+  background: #f67e7e;
+  border: none;
+  margin-bottom: 54px;
+}
+.features-title-side h2 {
+  font-size: 48px;
+  line-height: 48px;
+}
+
+.features-list {
+  max-width: 540px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.feature-item {
+  display: flex;
+  gap: 23px;
+  align-items: flex-start;
+}
+.feature-text h3 {
+  color: #f67e7e;
+  margin-bottom: 8px;
+  font-size: 18px;
+}
+.feature-text p {
+  opacity: 0.8;
+  font-size: 15px;
+  line-height: 25px;
+}
+
+/* TESTIMONIALS */
+.testimonials-section {
+  background-color: #004047;
+  padding: 140px 0;
+  text-align: center;
+}
+.section-title {
+  font-size: 48px;
+  margin-bottom: 56px;
+}
+.success-text {
+  color: #79c8c7;
+}
+.testimonials-grid {
+  display: flex;
+  gap: 30px;
+}
+.card {
+  flex: 1;
+  position: relative;
+}
+.quote {
+  font-size: 100px;
+  color: #f67e7e;
+  opacity: 0.3;
+  display: block;
+  margin-bottom: -60px;
+  font-family: serif;
+}
+.card p {
+  font-size: 15px;
+  line-height: 25px;
+  margin-bottom: 24px;
+  position: relative;
+  z-index: 2;
+}
+.card h4 {
+  color: #79c8c7;
+  margin-bottom: 5px;
+}
+.card .job {
+  font-size: 13px;
+  font-style: italic;
+  margin-bottom: 24px;
+}
+.card img {
+  width: 62px;
+  height: 62px;
+  border-radius: 50%;
+  border: 2px solid #79c8c7;
+}
+/* --- CTA SECTION (Pushti bo'lim) --- */
+.cta-section {
+  background-color: #f67e7e; /* Pushti fon */
+  padding: 76px 0;
+  position: relative;
+  overflow: hidden; /* Dekorativ rasm chiqib ketmasligi uchun */
+}
+
+.cta-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  z-index: 5;
+}
+
+.cta-title {
+  color: #012d32; /* To'q yashil matn */
+  font-size: clamp(32px, 5vw, 48px); /* Ekran bilan birga silliq kichrayadi */
+  line-height: 1;
+}
+
+/* Dekorativ shakl - chap pastki burchakda */
+.cta-shape-left {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  z-index: 1;
+  width: clamp(100px, 15vw, 200px); /* Ekran bilan birga kichrayadi */
+}
+
+/* To'q rangli tugma stili */
+.cta-btn {
+  color: #012d32 !important;
+  border-color: #012d32 !important;
+}
+
+.cta-btn:hover {
+  background-color: #012d32 !important;
+  color: #ffffff !important;
+}
+/* --- FOOTER SECTION --- */
+.footer-section {
+  background-color: #002529; /* Eng to'q yashil fon */
+  padding: 48px 0;
+  color: #ffffff;
+}
+
+.footer-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+/* Chap taraf (Logo, Nav, Socials) */
+.footer-left {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100px; /* Balandlikni Figma bo'yicha berish */
+}
+
+.footer-logo-box {
+  display: flex;
+  align-items: center;
+  gap: 80px;
+}
+
+.footer-nav a {
+  color: #ffffff;
+  text-decoration: none;
+  margin-right: 20px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.footer-nav a:hover {
+  color: #f67e7e;
+}
+
+.social-links {
+  display: flex;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+/* O'ng taraf (Address, Copyright) */
+.footer-right {
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100px;
+}
+
+.footer-address {
+  font-style: normal;
+  opacity: 0.6;
+  line-height: 25px;
+  font-size: 15px;
+}
+
+.copyright {
+  opacity: 0.6;
+  font-size: 15px;
+  margin-top: 20px;
+}
+
+/* --- RESPONSIVE (Planshet va Telefon) --- */
+
+@media (max-width: 1024px) {
+  .footer-wrapper {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 40px;
+  }
+
+  .footer-left,
+  .footer-right {
+    height: auto;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-logo-box {
+    flex-direction: column;
+    gap: 24px;
+    margin-bottom: 24px;
+  }
+
+  .footer-right {
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-section {
+    padding: 64px 20px;
+  }
+
+  .footer-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .footer-nav a {
+    margin: 0;
+  }
+}
+
+/* --- RESPONSIVE (Moslashuvchanlik) --- */
+@media (max-width: 768px) {
+  .cta-section {
+    padding: 80px 0;
+  }
+
+  .cta-container {
+    flex-direction: column; /* Ustma-ust tushadi */
+    text-align: center;
+    gap: 24px;
+  }
+
+  .cta-title {
+    max-width: 450px;
+  }
+}
+
+@media (max-width: 480px) {
+  .cta-section {
+    padding: 64px 24px;
+  }
+
+  .cta-title {
+    font-size: 32px;
+  }
+}
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+  .hero-content,
+  .features-wrapper,
+  .navbar,
+  .testimonials-grid {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .nav-left {
+    flex-direction: column;
+    gap: 40px;
+    margin-bottom: 30px;
+  }
+  .nav-links a {
+    margin: 0 15px;
+  }
+  .hero-title {
+    margin-bottom: 30px;
+  }
+  .blue-line,
+  .red-line {
+    margin: 0 auto 30px auto;
+  }
+  .feature-item {
+    text-align: left;
+  }
+  .features-list,
+  .testimonials-grid {
+    margin-top: 50px;
+  }
+}
+
+.shape-bottom {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 200px;
+}

@@ -1,0 +1,298 @@
+/* 1. Umumiy sozlamalar */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  background-color: #014e56; /* Headerning asosiy foni */
+  color: #ffffff;
+}
+
+.container {
+  max-width: 1110px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* 2. About Hero Section */
+.about-hero {
+  background-color: #014e56;
+  padding: 73px 0 120px 0;
+  position: relative;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 120px;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 80px;
+}
+
+.nav-links a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  margin-right: 40px;
+}
+
+.contact-btn {
+  padding: 12px 32px;
+  border: 2px solid #ffffff;
+  border-radius: 25px;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.about-hero-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.about-title {
+  font-size: 64px;
+  font-weight: bold;
+}
+
+.about-text {
+  max-width: 730px;
+}
+
+.red-line {
+  width: 50px;
+  height: 4px;
+  background-color: #f67e7e; /* Pushti chiziq */
+  border: none;
+  margin-bottom: 40px;
+}
+
+.about-text p {
+  font-size: 18px;
+  line-height: 28px;
+}
+
+/* 3. Directors Section (Meet the directors) */
+.directors-section {
+  background-color: #004047; /* To'qroq yashil fon */
+  padding: 140px 0;
+  text-align: center;
+}
+
+.directors-main-title {
+  font-size: 48px;
+  margin-bottom: 64px;
+}
+
+.directors-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 ta ustun */
+  gap: 30px;
+}
+
+.director-card {
+  background-color: #012d32; /* Kartochka foni */
+  padding: 32px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 250px;
+}
+
+.director-img {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  border: 2px solid #c4fffe;
+  margin-bottom: 16px;
+}
+
+.director-card h3 {
+  color: #79c8c7; /* Ism rangi */
+  font-size: 18px;
+  margin-bottom: 4px;
+}
+
+.director-card p {
+  font-size: 15px;
+  font-style: italic;
+}
+
+/* Plus tugmasi */
+.plus-btn {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background-color: #f67e7e;
+  border: none;
+  color: #012d32;
+  font-size: 30px;
+  position: absolute;
+  bottom: -28px;
+  cursor: pointer;
+}
+
+/* 4. Clients Section */
+.clients-section {
+  background-color: #012d32;
+  padding: 140px 0;
+  text-align: center;
+}
+
+.clients-title {
+  font-size: 48px;
+  margin-bottom: 64px;
+}
+
+.clients-grid {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.clients-grid img {
+  max-width: 150px;
+  filter: brightness(0) invert(1); /* Logolarni oq qilish */
+  opacity: 0.7;
+}
+/* --- CTA SECTION --- */
+.cta-section {
+  background-color: #f67e7e; /* Pushti fon */
+  padding: 76px 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.cta-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  z-index: 5;
+}
+
+.cta-title {
+  color: #012d32;
+  font-size: clamp(32px, 5vw, 48px);
+  font-weight: bold;
+}
+
+.cta-shape {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 200px;
+  z-index: 1;
+}
+
+.cta-btn {
+  color: #012d32 !important;
+  border-color: #012d32 !important;
+}
+
+.cta-btn:hover {
+  background-color: #012d32 !important;
+  color: #ffffff !important;
+}
+
+/* --- FOOTER SECTION --- */
+.footer-section {
+  background-color: #002529; /* Eng to'q yashil */
+  padding: 48px 0;
+  color: #ffffff;
+}
+
+.footer-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+/* Footer Ustunlari */
+.footer-nav-col {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.footer-links a {
+  color: #ffffff;
+  text-decoration: none;
+  margin-right: 20px;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.footer-address-col address {
+  font-style: normal;
+  opacity: 0.6;
+  line-height: 25px;
+  font-size: 15px;
+}
+
+.footer-social-col {
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 16px;
+  justify-content: flex-end;
+}
+
+.copyright {
+  opacity: 0.6;
+  font-size: 15px;
+}
+
+/* --- RESPONSIVE (Planshet va Telefon) --- */
+@media (max-width: 768px) {
+  .cta-container, .footer-wrapper {
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    gap: 40px;
+  }
+
+  .footer-social-col {
+    text-align: center;
+    align-items: center;
+    height: auto;
+  }
+
+  .social-icons {
+    justify-content: center;
+    margin-bottom: 16px;
+  }
+  
+  .footer-links a {
+    margin: 0 10px;
+  }
+}
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+  .directors-grid { grid-template-columns: repeat(2, 1fr); }
+  .about-hero-content { flex-direction: column; align-items: center; text-align: center; }
+  .red-line { margin: 0 auto 30px auto; }
+}
+
+@media (max-width: 700px) {
+  .directors-grid { grid-template-columns: 1fr; }
+}
